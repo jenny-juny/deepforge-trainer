@@ -185,7 +185,7 @@ class ModelOptimizer:
             flops, params = profile(model, inputs=(sample_input,), verbose=False)
             report["estimated_flops"] = flops
         except ImportError:
-            report["estimated_flops"] = "unavailable (install thop)")
+            report["estimated_flops"] = "unavailable (install thop)"
 
         return report
 
