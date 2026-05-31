@@ -1,0 +1,15 @@
+version: '3.9'
+services:
+  trainer:
+    build: .
+    ports: ["8022:8022"]
+    volumes:
+      - ./models:/app/models
+      - ./data:/app/data
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
