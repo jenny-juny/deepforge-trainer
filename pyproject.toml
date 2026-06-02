@@ -1,0 +1,10 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+[project]
+name = "deepforge-trainer"
+version = "1.0.0"
+description = "Distributed Model Training Framework for Industrial ML"
+license = {text = "MIT"}
+requires-python = ">=3.11"
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
